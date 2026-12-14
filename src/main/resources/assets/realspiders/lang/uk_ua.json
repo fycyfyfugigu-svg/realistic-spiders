@@ -1,0 +1,8 @@
+{
+  "entity.realspiders.wolf_spider": "Павук-вовк",
+  "entity.realspiders.tarantula": "Тарантул",
+  "entity.realspiders.jumping_spider": "Павук-стрибун",
+  "item.realspiders.wolf_spider_spawn_egg": "Яйце виклику павука-вовка",
+  "item.realspiders.tarantula_spawn_egg": "Яйце виклику тарантула",
+  "item.realspiders.jumping_spider_spawn_egg": "Яйце виклику павука-стрибуна"
+}

@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "realspiders:item/jumping_spider_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1315860
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 15263968
+      }
+    ]
+  }
+}

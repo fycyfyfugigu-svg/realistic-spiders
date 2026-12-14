@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "realspiders",
+	"version": "${version}",
+	"name": "Realistic Spiders",
+	"description": "Adds anatomically accurate spiders: wolf spiders, tarantulas and jumping spiders with 8 jointed legs, pedipalps, chelicerae, realistic textures and species-specific behaviour.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.realspiders.RealisticSpiders"],
+		"client": ["com.realspiders.client.RealisticSpidersClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
